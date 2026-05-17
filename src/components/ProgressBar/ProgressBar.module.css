@@ -1,0 +1,16 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  height: 4px;
+  overflow: hidden;
+  background-color: #cad8ff;
+  border-radius: 99px;
+}
+
+.fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background-color: #0f56ff;
+  border-radius: inherit;
+  transition: width 0.35s ease;
+}

@@ -1,0 +1,21 @@
+.wrapper {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: min(610px, 100%);
+  pointer-events: none;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 900px) {
+  .wrapper {
+    position: relative;
+    margin-top: 24px;
+    width: min(520px, 100%);
+  }
+}
