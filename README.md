@@ -1,4 +1,4 @@
-# Login Flow — Frontend Assignment
+# Login Flow — Frontend Assignment (https://login-flow-pi.vercel.app/)
 
 A React + TypeScript implementation of the provided Figma account-creation flow. The UI uses the exported Figma illustration, scoped CSS Modules, controlled form inputs, and step-by-step validation.
 
